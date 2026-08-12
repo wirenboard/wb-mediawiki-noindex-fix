@@ -1,0 +1,4 @@
+{
+	"@metadata": { "authors": [ "Alexander Kilpio" ] },
+	"wbnoindexfix-desc": "Заставляет __NOINDEX__ реально отдавать noindex на вики, где ApprovedRevs перебивает robot-политики"
+}

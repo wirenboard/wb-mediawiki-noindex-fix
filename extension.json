@@ -1,0 +1,23 @@
+{
+	"name": "WbNoindexFix",
+	"version": "1.0.0",
+	"author": [ "Alexander Kilpio" ],
+	"url": "https://github.com/wirenboard/wb-mediawiki-noindex-fix",
+	"descriptionmsg": "wbnoindexfix-desc",
+	"license-name": "MIT",
+	"type": "other",
+	"requires": {
+		"MediaWiki": ">= 1.36.0"
+	},
+	"AutoloadNamespaces": {
+		"WbNoindexFix\\": "includes/"
+	},
+	"Hooks": {
+		"BeforePageDisplay": "WbNoindexFix\\Hooks::onBeforePageDisplay",
+		"ParserBeforeInternalParse": "WbNoindexFix\\Hooks::onParserBeforeInternalParse"
+	},
+	"MessagesDirs": {
+		"WbNoindexFix": [ "i18n" ]
+	},
+	"manifest_version": 2
+}

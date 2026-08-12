@@ -1,0 +1,4 @@
+{
+	"@metadata": { "authors": [ "Alexander Kilpio" ] },
+	"wbnoindexfix-desc": "Makes __NOINDEX__ actually emit noindex on wikis where ApprovedRevs overrides robot policies"
+}
